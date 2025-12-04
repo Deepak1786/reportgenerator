@@ -5,7 +5,7 @@ export default function About() {
   return (
     
    <>
-   <Header child={"Try"}/>
+   <Header child={"About"}/>
     <div style={styles.container}>
       <h1 style={styles.heading}>
         About <span style={{ color: "#d30000" }}>DAV University</span> Portal
